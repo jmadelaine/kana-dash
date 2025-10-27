@@ -1,0 +1,13 @@
+{
+  "trailingComma": "es5",
+  "tabWidth": 2,
+  "semi": false,
+  "singleQuote": true,
+  "printWidth": 140,
+  "endOfLine": "lf",
+  "arrowParens": "avoid",
+  "overrides": [
+    { "files": "*.test.*", "options": { "printWidth": 140 } },
+    { "files": "*.json", "options": { "printWidth": 180 } }
+  ]
+}
